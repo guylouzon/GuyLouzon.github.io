@@ -1,212 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guy Louzon - Projects Portfolio</title>
-    
-    <!-- Include React and ReactDOM -->
-    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-    
-    <!-- Include Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guy Louzon | Data leader: platforms, BI and data products</title>
+<meta name="description" content="Guy Louzon is a data leader with about 20 years across banking, payments, telecom, gaming and adtech. He builds data platforms and turns them into products and decisions.">
+<meta property="og:title" content="Guy Louzon | Data leader">
+<meta property="og:description" content="About 20 years in data across banking, payments, telecom, gaming and adtech. Platforms, BI and data products.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guylouzon.github.io/">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/9468761?v=4">
+<meta name="theme-color" content="#0b0f17">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="site.css">
 </head>
-<body class="bg-gray-100">
-    <div id="root"></div>
+<body>
+<nav><div class="wrap">
+ <a class="brand" href="#top">Guy Louzon</a>
+ <ul>
+  <li><a href="#about">About</a></li>
+  <li><a href="#work">Work</a></li>
+  <li><a href="#interq">interQ</a></li>
+  <li class="hide-m"><a href="#side">Side projects</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul>
+</div></nav>
 
-    <script type="text/babel">
+<main id="top" class="wrap">
+ <header class="hero">
+  <div>
+   <div class="eyebrow">Data leadership</div>
+   <h1>I build data platforms and turn them into products and decisions.</h1>
+   <p class="lead"><b>About 20 years in data</b> across banking, payments, telecom, gaming and adtech. I lead analyst, BI and data teams, and work directly with product and business owners.</p>
+   <div class="btns">
+    <a class="btn primary" href="https://linkedin.com/in/guylouzon">LinkedIn profile and resume</a>
+    <a class="btn" href="mailto:guy.louzon@gmail.com">e-mail</a>
+    <a class="btn" href="https://github.com/GuyLouzon">GitHub</a>
+   </div>
+  </div>
+  <img class="avatar" src="https://avatars.githubusercontent.com/u/9468761?v=4" alt="Guy Louzon">
+ </header>
 
-const Header = () => {
-    const [isMenuOpen, setIsMenuOpen] = React.useState(false);
+ <section id="about">
+  <h2>About</h2>
+  <div class="facts">
+   <div class="fact"><b>~20 years</b><span>in data, banking to adtech</span></div>
+   <div class="fact"><b>Teams of up to 9</b><span>analysts managed at Qiwi</span></div>
+   <div class="fact"><b>Two teams</b><span>led at CrazyLabs</span></div>
+   <div class="fact"><b>End to end</b><span>from warehouse and ETL to customer-facing products</span></div>
+  </div>
+ </section>
 
-    const socialLinks = [
-        { href: 'https://github.com/GuyLouzon', text: 'GitHub', className: 'bg-white text-blue-700' },
-        { href: 'https://interq.link/42/6x7.php?v=webapp&channel=57', text: 'InterQ', className: 'bg-white text-blue-700' },
-        { href: 'https://stackoverflow.com/users/4207055/guy-louzon', text: 'StackOverflow', className: 'bg-white text-orange-500' },
-        { href: 'https://linkedin.com/in/guylouzon', text: 'LinkedIn', className: 'bg-transparent border-2 border-white text-white' },
-        { href: 'mailto:guy.louzon@gmail.com', text: 'e-mail', className: 'bg-transparent border-2 border-white text-white' }
-    ];
+ <section id="work">
+  <h2>What I do</h2>
+  <div class="grid">
+   <div class="card"><h3>Data platforms</h3><p>Warehouses, ETL and data quality built so the business can rely on them. Cross-company warehouse work at Perion, warehouse to products at Rapaport.</p></div>
+   <div class="card"><h3>Data products</h3><p>Customer-facing data products. At Rapaport as VP Data and Product: dealer pricing benchmarking and market insight.</p></div>
+   <div class="card"><h3>Analytics and BI leadership</h3><p>Leading analysts and BI teams, A/B testing, and machine learning used inside business flows.</p></div>
+   <div class="card"><h3>Business and finance depth</h3><p>Banking economics and payments data. I understand unit economics, risk and how data connects to revenue.</p></div>
+  </div>
+  <h2 style="margin-top:36px">Where I have worked</h2>
+  <div class="grid">
+   <div class="card"><h3>Rapaport</h3><p>VP Data and Product. Diamond market pricing data.</p></div>
+   <div class="card"><h3>CrazyLabs</h3><p>Analytics leadership in mobile gaming and ads.</p></div>
+   <div class="card"><h3>Perion</h3><p>Data warehouse project and the ContentIQ role. Adtech and media.</p></div>
+   <div class="card"><h3>Qiwi</h3><p>Payments and financial services analytics.</p></div>
+   <div class="card"><h3>Golan Telecom</h3><p>Senior Analyst / Economist.</p></div>
+   <div class="card"><h3>Mizrahi-Tefahot Bank</h3><p>Economist in the economics department. Earlier a data analyst, then team leader in retail sales.</p></div>
+  </div>
+ </section>
 
-    return React.createElement('header', {
-        className: 'bg-gradient-to-r from-blue-500 to-blue-700 text-white py-16'
-    }, [
-        React.createElement('div', {
-            className: 'container mx-auto px-4'
-        }, [
-            // Mobile menu button
-            React.createElement('button', {
-                className: 'md:hidden w-full text-white mb-4 flex items-center justify-center',
-                onClick: () => setIsMenuOpen(!isMenuOpen)
-            }, [
-                React.createElement('span', { className: 'mr-2' }, 'Social Links'),
-                React.createElement('i', { 
-                    className: `fas fa-${isMenuOpen ? 'times' : 'bars'}`
-                })
-            ]),
-            React.createElement('div', {
-                className: 'flex flex-col md:flex-row items-center justify-between'
-            }, [
-                React.createElement('div', {
-                    className: 'md:w-1/2 text-center md:text-left mb-8 md:mb-0'
-                }, [
-                    React.createElement('h1', {
-                        className: 'text-4xl md:text-5xl font-bold mb-4'
-                    }, 'Guy Louzon'),
-                    React.createElement('p', {
-                        className: 'text-xl mb-6 text-blue-100'
-                    }, 'Running code'),
-                    React.createElement('p', {
-                        className: 'text-lg mb-8 text-blue-50'
-                    }, 'Twitter is arguing, LinkedIn is cringe. what\'s Github.io...?'),
-                    // Social links container with mobile responsiveness
-                    React.createElement('div', {
-                        className: `${isMenuOpen ? 'flex' : 'hidden'} md:flex flex-col md:flex-row md:flex-wrap gap-2 justify-center md:justify-start`
-                    }, socialLinks.map((link, index) =>
-                        React.createElement('a', {
-                            key: index,
-                            href: link.href,
-                            className: `${link.className} px-6 py-2 rounded-full hover:bg-blue-50 transition-colors text-center`
-                        }, link.text)
-                    ))
-                ]),
-                React.createElement('div', {
-                    className: 'md:w-1/3'
-                }, [
-                    React.createElement('img', {
-                        src: 'https://avatars.githubusercontent.com/u/9468761?v=4',
-                        alt: 'Guy Louzon',
-                        className: 'rounded-full w-64 h-64 object-cover border-4 border-white shadow-lg'
-                    })
-                ])
-            ])
-        ])
-    ]);
-};
-        const ProjectCard = ({ title, description, link, icon }) => {
-            return React.createElement('div', {
-                className: 'bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow',
-                onClick: () => window.location.href = link
-            }, [
-                React.createElement('div', {
-                    className: 'flex items-center mb-4'
-                }, [
-                    React.createElement('i', {
-                        className: `${icon} text-2xl text-blue-500 mr-3`
-                    }),
-                    React.createElement('h2', {
-                        className: 'text-xl font-bold'
-                    }, title)
-                ]),
-                React.createElement('p', {
-                    className: 'text-gray-600 mb-4'
-                }, description),
-                React.createElement('a', {
-                    href: link,
-                    className: 'text-blue-500 hover:text-blue-700'
-                }, 'View Project →')
-            ]);
-        };
+ <section id="interq">
+  <h2>Case study</h2>
+  <div class="case">
+   <h3>interQ</h3>
+   <p>A product I designed, built and run on my own: save articles and pages from the browser, then read them on any screen, including e-readers. It is live and free to use.</p>
+   <div class="tags"><span class="tag">Product</span><span class="tag">Browser extension</span><span class="tag">E-reader reading view</span><span class="tag">Web app</span></div>
+   <div class="btns" style="margin-top:8px"><a class="btn primary" href="https://interq.link/">Open interQ</a></div>
+  </div>
+ </section>
 
-        const App = () => {
-            const projects = [
-                {
-                    title: 'Games Collection',
-                    description: 'A collection of browser-based games including puzzles and strategy games.',
-                    link: '/games/',
-                    icon: 'fas fa-gamepad'
-                },
-                {
-                    title: 'Time Link Generator',
-                    description: 'Generate calendar links and time-based content easily.',
-                    link: '/timelink/',
-                    icon: 'fas fa-calendar-alt'
-                },
-                // {
-                //     title: 'Branch System',
-                //     description: 'A dynamic content management system for web applications.',
-                //     link: '/branches/',
-                //     icon: 'fas fa-code-branch'
-                // }
-                {
-                    title: 'Timeseries based Sales prediction',
-                    description: 'A machine learning model for predicting sales based on historical data.',
-                    link: 'https://github.com/guylouzon/sales-prediction/tree/main',
-                    icon: 'fas fa-robot'
-                },
-                {
-                    title: 'Various python projects',
-                    description: 'A collection of Python projects including data analysis and machine learning.',
-                    link: 'https://github.com/guylouzon/python-stuff/tree/main',
-                    icon: 'fas fa-robot'
-                },
-                {
-                    title: 'Kaggle',
-                    description: 'A few Machine Learning projects.',
-                    link: 'https://www.kaggle.com/guylouzon',
-                    icon: 'fas fa-robot'
-                },
-                {
-                    title: 'Blog posts on Medium',
-                    description: 'Blog posts about business, ecoinomics, and technology.',
-                    link: 'https://medium.com/@guylouzon',
-                    icon: 'fas fa-newspaper'
-                },
-                {
-                    title: 'Davar1 article collection',
-                    description: 'A few articles written on the Davar1 website (in Hebrew).',
-                    link: 'https://www.davar1.co.il/writer/%D7%92%D7%99%D7%90-%D7%9C%D7%95%D7%96%D7%95%D7%9F/',
-                    icon: 'fas fa-newspaper'
-                }
-            ];
+ <section id="writing">
+  <h2>Writing</h2>
+  <div class="grid">
+   <a class="card" href="https://medium.com/@guylouzon"><h3>Medium</h3><p>Posts about business, economics and technology.</p></a>
+   <a class="card" href="https://www.davar1.co.il/writer/%D7%92%D7%99%D7%90-%D7%9C%D7%95%D7%96%D7%95%D7%9F/"><h3>Davar1</h3><p>Articles in Hebrew.</p></a>
+  </div>
+ </section>
 
-            return React.createElement('div', {
-                className: 'min-h-screen'
-            }, [
-                React.createElement(Header),
-                React.createElement('main', {
-                    className: 'container mx-auto px-4 py-16'
-                }, [
-                    React.createElement('h2', {
-                        className: 'text-3xl font-bold text-center mb-12'
-                    }, 'Featured Projects'),
-                    React.createElement('div', {
-                        className: 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'
-                    }, projects.map((project, index) =>
-                        React.createElement(ProjectCard, {
-                            key: index,
-                            ...project
-                        })
-                    ))
-                ]),
-                React.createElement('footer', {
-                    className: 'text-center mt-8 text-gray-600'
-                }, [
-                    React.createElement('p', null, '© 2025 Guy Louzon'),
-                    React.createElement('div', {
-                        className: 'flex justify-center space-x-4 mt-4'
-                    }, [
-                        React.createElement('a', {
-                            href: 'https://github.com/GuyLouzon',
-                            className: 'text-gray-600 hover:text-gray-900'
-                        }, React.createElement('i', {
-                            className: 'fab fa-github text-2xl'
-                        }))
-                    ])
-                ])
-            ]);
-        };
+ <section id="side">
+  <h2>Side projects</h2>
+  <div class="grid">
+   <a class="card" href="/games/"><h3>Games Collection</h3><p>Browser-based puzzle and strategy games.</p></a>
+   <a class="card" href="/timelink/"><h3>Time Link Generator</h3><p>Generate calendar links and time-based content.</p></a>
+   <a class="card" href="https://github.com/guylouzon/sales-prediction/tree/main"><h3>Time-series sales prediction</h3><p>A machine learning model that predicts sales from historical data.</p></a>
+   <a class="card" href="https://github.com/guylouzon/python-stuff/tree/main"><h3>Python projects</h3><p>Data analysis and machine learning experiments.</p></a>
+   <a class="card" href="https://www.kaggle.com/guylouzon"><h3>Kaggle</h3><p>A few machine learning projects.</p></a>
+  </div>
+ </section>
+</main>
 
-        ReactDOM.render(
-            React.createElement(App),
-            document.getElementById('root')
-        );
-    </script>
-
-    <!-- Babel for JSX support -->
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<footer id="contact"><div class="wrap">
+ <span>&copy; 2026 Guy Louzon</span>
+ <span>
+  <a href="https://linkedin.com/in/guylouzon">LinkedIn</a> &middot;
+  <a href="mailto:guy.louzon@gmail.com">e-mail</a> &middot;
+  <a href="https://github.com/GuyLouzon">GitHub</a> &middot;
+  <a href="https://stackoverflow.com/users/4207055/guy-louzon">StackOverflow</a>
+ </span>
+</div></footer>
 </body>
 </html>
