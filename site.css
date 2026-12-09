@@ -46,3 +46,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  nav ul{gap:12px;font-size:13px}
  nav ul li.hide-m{display:none}
 }
+.btn.linkedin{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.btn.linkedin:hover{background:#004182;border-color:#004182}
+.card p.meta{margin-top:10px;font-size:13px;color:#6f7b92}
